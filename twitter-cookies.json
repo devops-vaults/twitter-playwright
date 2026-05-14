@@ -1,0 +1,162 @@
+[
+  {
+    "name": "__cf_bm",
+    "value": "ZjcBJuH.AiVByzoVOz3X0E8Wn902eTYOOUYX4TL37rM-1778741614.7537606-1.0.1.1-NQbwN3Fco8cXTJp_J6fWbRKZA6eqZ_.kw6yEVAwSChfST.ahBxv_8WI7BNjc91mhfft9BClMKtzmMS8ZlzKkZ_w5k6MUtVRtXieSqDeft4CCAYWI0p8HY6h3PtIufynJ",
+    "domain": ".x.com",
+    "path": "/",
+    "expires": 1747207415,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "__cuid",
+    "value": "b8922975523d4f678610bb724bc0713a",
+    "domain": ".x.com",
+    "path": "/",
+    "expires": 1781980418,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_ga",
+    "value": "GA1.1.990784295.1772525964",
+    "domain": ".x.com",
+    "path": "/",
+    "expires": 1775185164,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_ga_BLY4P7T5KW",
+    "value": "GS2.1.s1772525964$o1$g0$t1772525964$j60$l0$h0",
+    "domain": ".x.com",
+    "path": "/",
+    "expires": 1775185164,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "att",
+    "value": "1-S7mm9kvMNZb1kLMhYI0VV7Ni8zXDN1C0pDWKbQaL",
+    "domain": ".x.com",
+    "path": "/",
+    "expires": 1747221582,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "auth_token",
+    "value": "4073d543eb56623ac56fb36c223972d2ab029700",
+    "domain": ".x.com",
+    "path": "/",
+    "expires": 1781918381,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "ct0",
+    "value": "34f8c17d18763279d4757ac627e6a7820aace8093feeed1adc1763e1674600625bb3226d9c60f3dc106d41c7b952de15fba482d80d1e8726f4bc3607c121740ba751ed8410626c878e6ccc80a6801157",
+    "domain": ".x.com",
+    "path": "/",
+    "expires": 1781918382,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "dnt",
+    "value": "1",
+    "domain": ".x.com",
+    "path": "/",
+    "expires": 1781918333,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "g_state",
+    "value": "{\"i_l\":0,\"i_ll\":1778673536557,\"i_e\":{\"enable_itp_optimization\":22},\"i_et\":1778673425675,\"i_b\":\"E7WlN3vj1Dptpfh5Mp0sc7YoEEV7t0FZCIWQgTkoxFg\"}",
+    "domain": "x.com",
+    "path": "/",
+    "expires": 1762671536,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "guest_id",
+    "value": "v1%3A177867353401830090",
+    "domain": ".x.com",
+    "path": "/",
+    "expires": 1781918334,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "guest_id_ads",
+    "value": "v1%3A177867353401830090",
+    "domain": ".x.com",
+    "path": "/",
+    "expires": 1781980434,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "guest_id_marketing",
+    "value": "v1%3A177867353401830090",
+    "domain": ".x.com",
+    "path": "/",
+    "expires": 1781980434,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "kdt",
+    "value": "pMOWtKz5DIZYMgkutv7QGvPiYEkiEVAin7yFJWfS",
+    "domain": ".x.com",
+    "path": "/",
+    "expires": 1781918381,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "lang",
+    "value": "en",
+    "domain": "x.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "personalization_id",
+    "value": "\"v1_o+yrpGfwqsbaYbemUnMGrw==\"",
+    "domain": ".x.com",
+    "path": "/",
+    "expires": 1781918334,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "twid",
+    "value": "u%3D1945775728634499072",
+    "domain": ".x.com",
+    "path": "/",
+    "expires": 1778812434,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  }
+]

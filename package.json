@@ -1,0 +1,15 @@
+{
+  "name": "twitter-automation",
+  "version": "1.0.0",
+  "description": "Twitter automation with Playwright",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.7.0"
+  }
+}
